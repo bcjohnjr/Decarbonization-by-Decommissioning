@@ -1,0 +1,225 @@
+{
+  "version": "DtD v1.3",
+  "share_total_inventory": 0.9093296135226061,
+  "share_military_stockpile": 0.8948178553104156,
+  "three_total": 11082,
+  "Phase I (2035) total": 4620,
+  "Phase I (2035) cut vs 2026 total": 0.5831077422847861,
+  "Phase I (2035) warheads eliminated": 6462,
+  "Phase II (2045) total": 2620,
+  "Phase II (2045) cut vs 2026 total": 0.7635805811225411,
+  "Phase II (2045) warheads eliminated": 8462,
+  "Phase I (2035) HEU surplus t": 849.1,
+  "Phase I (2035) U235 surplus t": 764.1899999999999,
+  "Phase I (2035) Pu surplus t": 184.22,
+  "Phase I (2035) HEU surplus unc t": 120.03749414245534,
+  "Phase II (2045) HEU surplus t": 949.1,
+  "Phase II (2045) U235 surplus t": 854.1899999999999,
+  "Phase II (2045) Pu surplus t": 200.22,
+  "Phase II (2045) HEU surplus unc t": 120.03749414245534,
+  "fleet_gwt_central": 609.10784,
+  "fleet_gwd_per_yr": 204941.766288,
+  "fleet_u235_t_per_yr": 192.57999999999998,
+  "first_cores_u235_t": 630.5326570400001,
+  "energy_heu_gwd": 905441.3999999999,
+  "energy_heu_twh_th": 21730.593599999997,
+  "energy_pu_gwd": {
+    "low": 90099.0,
+    "central": 114125.4,
+    "high": 180198.0
+  },
+  "fleet_years_central": 4.974909792507721,
+  "fleet_years_low": 4.8576745386345,
+  "fleet_years_high": 5.297306740659078,
+  "fleet_years_russia_envelope_case": 5.845909623731308,
+  "fleet_gwt_russia_envelope_case": 516.15534,
+  "first_core_fraction_russia_envelope": 0.6293449432093564,
+  "first_core_fraction_of_surplus_u235": 0.7381644096044208,
+  "msr_startup_gwe_from_u235": 569.4599999999999,
+  "fast_startup_gwe_from_pu": 20.022,
+  "china_thorium_startup_fraction": 0.44486589634624624,
+  "electricity_equiv_twh_e": 9787.841279999999,
+  "haleu_cost_usd_per_kg": 19125.67979555521,
+  "haleu_natu_kg_per_kg": 42.29934924078092,
+  "haleu_swu_per_kg": 41.00111527826181,
+  "haleu_from_surplus_t": 4325.012658227847,
+  "value_avoided_natu_swu_bn": 82.71880721298886,
+  "natu_avoided_t": 182945.22090117793,
+  "blast": [
+    {
+      "scenario": "2026 military stockpiles",
+      "warheads": 8720,
+      "mean_yield_kt": 100.0,
+      "r5psi_km": 3.3,
+      "area_km2": 297520,
+      "frac_earth_land": 0.002,
+      "times_built_up_area": 0.34,
+      "times_urban_admin_area": 0.075,
+      "multiples_of_5Tg_war": 87.2,
+      "multiples_of_150Tg_war": 1.98
+    },
+    {
+      "scenario": "2026 military stockpiles",
+      "warheads": 8720,
+      "mean_yield_kt": 200.0,
+      "r5psi_km": 4.15,
+      "area_km2": 472284,
+      "frac_earth_land": 0.00317,
+      "times_built_up_area": 0.55,
+      "times_urban_admin_area": 0.119,
+      "multiples_of_5Tg_war": 87.2,
+      "multiples_of_150Tg_war": 1.98
+    },
+    {
+      "scenario": "2026 military stockpiles",
+      "warheads": 8720,
+      "mean_yield_kt": 400.0,
+      "r5psi_km": 5.23,
+      "area_km2": 749704,
+      "frac_earth_land": 0.00503,
+      "times_built_up_area": 0.87,
+      "times_urban_admin_area": 0.188,
+      "multiples_of_5Tg_war": 87.2,
+      "multiples_of_150Tg_war": 1.98
+    },
+    {
+      "scenario": "Phase I",
+      "warheads": 4620,
+      "mean_yield_kt": 100.0,
+      "r5psi_km": 3.3,
+      "area_km2": 157631,
+      "frac_earth_land": 0.00106,
+      "times_built_up_area": 0.18,
+      "times_urban_admin_area": 0.04,
+      "multiples_of_5Tg_war": 46.2,
+      "multiples_of_150Tg_war": 1.05
+    },
+    {
+      "scenario": "Phase I",
+      "warheads": 4620,
+      "mean_yield_kt": 200.0,
+      "r5psi_km": 4.15,
+      "area_km2": 250224,
+      "frac_earth_land": 0.00168,
+      "times_built_up_area": 0.29,
+      "times_urban_admin_area": 0.063,
+      "multiples_of_5Tg_war": 46.2,
+      "multiples_of_150Tg_war": 1.05
+    },
+    {
+      "scenario": "Phase I",
+      "warheads": 4620,
+      "mean_yield_kt": 400.0,
+      "r5psi_km": 5.23,
+      "area_km2": 397205,
+      "frac_earth_land": 0.00267,
+      "times_built_up_area": 0.46,
+      "times_urban_admin_area": 0.1,
+      "multiples_of_5Tg_war": 46.2,
+      "multiples_of_150Tg_war": 1.05
+    },
+    {
+      "scenario": "Phase II",
+      "warheads": 2620,
+      "mean_yield_kt": 100.0,
+      "r5psi_km": 3.3,
+      "area_km2": 89393,
+      "frac_earth_land": 0.0006,
+      "times_built_up_area": 0.1,
+      "times_urban_admin_area": 0.022,
+      "multiples_of_5Tg_war": 26.2,
+      "multiples_of_150Tg_war": 0.6
+    },
+    {
+      "scenario": "Phase II",
+      "warheads": 2620,
+      "mean_yield_kt": 200.0,
+      "r5psi_km": 4.15,
+      "area_km2": 141902,
+      "frac_earth_land": 0.00095,
+      "times_built_up_area": 0.16,
+      "times_urban_admin_area": 0.036,
+      "multiples_of_5Tg_war": 26.2,
+      "multiples_of_150Tg_war": 0.6
+    },
+    {
+      "scenario": "Phase II",
+      "warheads": 2620,
+      "mean_yield_kt": 400.0,
+      "r5psi_km": 5.23,
+      "area_km2": 225255,
+      "frac_earth_land": 0.00151,
+      "times_built_up_area": 0.26,
+      "times_urban_admin_area": 0.057,
+      "multiples_of_5Tg_war": 26.2,
+      "multiples_of_150Tg_war": 0.6
+    }
+  ],
+  "nuke_spend_3_bn": 92.2,
+  "avoided_mt_total": 5208.55,
+  "transport_saving_total_bn": 288.56,
+  "nuke_saving_total": {
+    "low": 23.05,
+    "central": 36.88,
+    "high": 50.71000000000001
+  },
+  "value_per_mbd_bn": {
+    "2025 average": 25.185,
+    "2026 average (EIA Nov 2026)": 35.405
+  },
+  "china_import_bill_bn": {
+    "2025 average": 292.146,
+    "2026 average (EIA Nov 2026)": 410.698
+  },
+  "russia_freed_petroleum_mbd_2050": 1.6660470377923655,
+  "russia_export_value_brent_bn": {
+    "2025 average": 41.959394646800725,
+    "2026 average (EIA Nov 2026)": 58.9863953730387
+  },
+  "russia_export_value_fob_sep2025_bn": 49.56279975604565,
+  "russia_leakage_break_even_share": 0.9036874581815479,
+  "russia_full_leakage_increase_mt": 25.909999999999968,
+  "deal": {
+    "russia_u235_surplus_t": 559.8,
+    "russia_first_cores_t": 166.2,
+    "russia_tradable_u235_t": 393.59999999999997,
+    "china_thorium_startup_t": 380.0,
+    "tradable_share_of_china_thorium_need": 1.0357894736842104,
+    "us_surplus_u235_t": 294.39,
+    "us_first_cores_t": 132.96525704000004,
+    "russia_share_heu_surplus": 0.6553577073016542,
+    "russia_share_pu_surplus": 0.5993407252022775,
+    "russia_share_warheads_cut": 0.5223351453557079,
+    "russia_gap_bn": 20.18,
+    "russia_equipment_share_of_gap": 0.7101090188305252,
+    "before_bn": {
+      "United States": 258.52,
+      "Russia": -16.38,
+      "China": 83.32000000000001
+    },
+    "us_contribution_bn": 12.926,
+    "china_contribution_bn": 4.166,
+    "us_contribution_per_t_bn": 0.053169347209082306,
+    "us_contribution_share_weapons_budget": 0.18679190751445085,
+    "china_contribution_share_equipment": 0.2907187718073971,
+    "base": {
+      "russia_own_cores_bn": 0.8047311346889305,
+      "russia_seed_sale_bn": 1.9057892576026656,
+      "after_bn": {
+        "United States": 245.594,
+        "China": 79.15400000000001,
+        "Russia": 3.422520392291597
+      }
+    },
+    "scarcity": {
+      "russia_own_cores_bn": 0.8047311346889305,
+      "russia_seed_sale_bn": 2.8586838864039983,
+      "after_bn": {
+        "United States": 245.594,
+        "China": 79.15400000000001,
+        "Russia": 4.37541502109293
+      }
+    },
+    "russia_after_foak_bn": -14.017479607708406
+  }
+}

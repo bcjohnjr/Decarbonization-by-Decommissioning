@@ -1,0 +1,4 @@
+country,nuke_spend_2025_bn,nuke_saving_low_bn,nuke_saving_central_bn,nuke_saving_high_bn,transport_saving_bn,transport_saving_low_bn,ref_mt,alt_mt,avoided_mt,note
+United States,69.2,17.3,27.7,38.1,230.82,29.59,3292.2,269.94,3022.26,"full-crop target vs continued petroleum, late-2025 prices; low = lowest price case"
+Russia,9.5,2.4,3.8,5.2,-20.18,-37.62,324.16,81.05,243.11,"V17 owner-inclusive selected mix: energy and delivery 68.44 + equipment 14.33; low = FOAK HTGR at $4,000/kWth"
+China,13.5,3.4,5.4,7.4,77.92,,2074.35,131.17,1943.18,"incl. vehicle ownership, late-2025 price reference"

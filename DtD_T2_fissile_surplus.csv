@@ -1,0 +1,7 @@
+phase,country,warheads_kept,heu_need_t,heu_surplus_t,heu_surplus_unc_t,u235_surplus_t,pu_need_t,pu_surplus_t,pu_surplus_unc_t
+Phase I (2035),United States,2000,100.0,277.1,0.0,249.39,16.0,71.8,0.0
+Phase I (2035),Russia,2000,100.0,572.0,120.0,514.8,16.0,112.0,8.0
+Phase I (2035),China,620,15.5,0.0,3.0,0.0,2.48,0.42,0.6
+Phase II (2045),United States,1000,50.0,327.1,0.0,294.39,8.0,79.8,0.0
+Phase II (2045),Russia,1000,50.0,622.0,120.0,559.8,8.0,120.0,8.0
+Phase II (2045),China,620,15.5,0.0,3.0,0.0,2.48,0.42,0.6
