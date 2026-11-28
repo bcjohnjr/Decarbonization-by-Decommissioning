@@ -1,0 +1,4 @@
+country,warheads_kept,warheads_eliminated,heu_existing_t,heu_new_designated_t,heu_of_which_from_dismantlement_t,heu_total_t,u235_existing_t,u235_new_t,u235_total_t,pu_existing_t,pu_new_designated_t,pu_of_which_from_dismantlement_t,pu_total_t
+United States,1000,4042,16.1,311.0,101.05,327.1,14.49,279.9,294.39,49.4,30.4,16.168,79.8
+Russia,1000,4420,0.0,622.0,110.5,622.0,0.0,559.8,559.8,40.0,80.0,17.68,120.0
+China,620,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.42,0.0,0.42

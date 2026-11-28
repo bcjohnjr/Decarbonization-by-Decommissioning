@@ -1,0 +1,15 @@
+quantity,p5,p50,p95
+heu_total_t,860.212,974.742,1088.637
+u235_total_t,705.691,823.488,945.734
+pu_total_t,195.583,204.209,212.761
+first_core_share,0.667,0.766,0.893
+years_operation,4.224,4.899,5.591
+ru_tradable_share_cn_cores,0.902,1.199,1.51
+breakeven_share,0.0,0.0817,0.3896
+seed_to_china_t,198.82,253.23,314.82
+first_core_coverage,0.676,0.803,0.963
+russia_npv_at_15pct,-47.61,25.61,120.32
+russia_npv_at_20pct,-36.09,43.5,160.88
+russia_npv_at_25pct,-26.27,60.28,202.61
+russia_npv_at_30pct,-17.01,77.42,244.89
+russia_npv_at_35pct,-8.57,94.34,289.06

@@ -1,0 +1,121 @@
+year,payer,recipient,item,usd_bn,kind
+2027,United States,Russia,payment for verified reductions,0.2054,transfer
+2027,China,Russia,equipment price discount (export subsidy),0.0,transfer
+2027,China,Russia,cash credit beyond equipment premium,0.0,transfer
+2028,United States,Russia,payment for verified reductions,0.4947,transfer
+2028,China,Russia,equipment price discount (export subsidy),0.0,transfer
+2028,China,Russia,cash credit beyond equipment premium,0.0,transfer
+2029,United States,Russia,payment for verified reductions,0.7841,transfer
+2029,China,Russia,equipment price discount (export subsidy),0.0,transfer
+2029,China,Russia,cash credit beyond equipment premium,0.0,transfer
+2030,United States,Russia,payment for verified reductions,1.1823,transfer
+2030,China,Russia,equipment price discount (export subsidy),0.6824,transfer
+2030,China,Russia,cash credit beyond equipment premium,0.2036,transfer
+2031,United States,Russia,payment for verified reductions,1.5806,transfer
+2031,China,Russia,equipment price discount (export subsidy),1.3648,transfer
+2031,China,Russia,cash credit beyond equipment premium,0.4488,transfer
+2031,China,Russia,seed fuel purchase,0.4938,transfer
+2031,(outside),China,avoided first-core feedstock purchase,0.4938,real resource saving
+2031,Russia,(outside),"downblending, handling and safeguards",0.0223,real resource cost
+2032,United States,Russia,payment for verified reductions,1.9789,transfer
+2032,China,Russia,equipment price discount (export subsidy),2.0471,transfer
+2032,China,Russia,cash credit beyond equipment premium,0.694,transfer
+2032,China,Russia,seed fuel purchase,1.1012,transfer
+2032,(outside),China,avoided first-core feedstock purchase,1.1012,real resource saving
+2032,Russia,(outside),"downblending, handling and safeguards",0.0497,real resource cost
+2033,United States,Russia,payment for verified reductions,2.3771,transfer
+2033,China,Russia,equipment price discount (export subsidy),2.7295,transfer
+2033,China,Russia,cash credit beyond equipment premium,0.9393,transfer
+2033,China,Russia,seed fuel purchase,1.4378,transfer
+2033,(outside),China,avoided first-core feedstock purchase,1.4378,real resource saving
+2033,Russia,(outside),"downblending, handling and safeguards",0.0649,real resource cost
+2034,United States,Russia,payment for verified reductions,2.7754,transfer
+2034,China,Russia,equipment price discount (export subsidy),3.4119,transfer
+2034,China,Russia,cash credit beyond equipment premium,1.1845,transfer
+2034,China,Russia,seed fuel purchase,1.4378,transfer
+2034,(outside),China,avoided first-core feedstock purchase,1.4378,real resource saving
+2034,Russia,(outside),"downblending, handling and safeguards",0.0649,real resource cost
+2035,United States,Russia,payment for verified reductions,3.1736,transfer
+2035,China,Russia,equipment price discount (export subsidy),4.0943,transfer
+2035,China,Russia,cash credit beyond equipment premium,1.4298,transfer
+2035,China,Russia,seed fuel purchase,1.4378,transfer
+2035,(outside),China,avoided first-core feedstock purchase,1.4378,real resource saving
+2035,Russia,(outside),"downblending, handling and safeguards",0.0649,real resource cost
+2036,United States,Russia,payment for verified reductions,3.3979,transfer
+2036,China,Russia,equipment price discount (export subsidy),4.7767,transfer
+2036,China,Russia,cash credit beyond equipment premium,1.675,transfer
+2036,China,Russia,seed fuel purchase,1.4378,transfer
+2036,(outside),China,avoided first-core feedstock purchase,1.4378,real resource saving
+2036,Russia,(outside),"downblending, handling and safeguards",0.0649,real resource cost
+2037,United States,Russia,payment for verified reductions,3.5925,transfer
+2037,China,Russia,equipment price discount (export subsidy),5.459,transfer
+2037,China,Russia,cash credit beyond equipment premium,1.9202,transfer
+2037,China,Russia,seed fuel purchase,1.4378,transfer
+2037,(outside),China,avoided first-core feedstock purchase,1.4378,real resource saving
+2037,Russia,(outside),"downblending, handling and safeguards",0.0649,real resource cost
+2038,United States,Russia,payment for verified reductions,3.787,transfer
+2038,China,Russia,equipment price discount (export subsidy),6.1414,transfer
+2038,China,Russia,cash credit beyond equipment premium,2.1655,transfer
+2038,China,Russia,seed fuel purchase,1.4378,transfer
+2038,(outside),China,avoided first-core feedstock purchase,1.4378,real resource saving
+2038,Russia,(outside),"downblending, handling and safeguards",0.0649,real resource cost
+2039,United States,Russia,payment for verified reductions,3.9815,transfer
+2039,China,Russia,equipment price discount (export subsidy),6.8238,transfer
+2039,China,Russia,cash credit beyond equipment premium,2.4107,transfer
+2039,China,Russia,seed fuel purchase,1.4378,transfer
+2039,(outside),China,avoided first-core feedstock purchase,1.4378,real resource saving
+2039,Russia,(outside),"downblending, handling and safeguards",0.0649,real resource cost
+2040,United States,Russia,payment for verified reductions,4.176,transfer
+2040,China,Russia,equipment price discount (export subsidy),7.5062,transfer
+2040,China,Russia,cash credit beyond equipment premium,2.656,transfer
+2040,China,Russia,seed fuel purchase,1.4378,transfer
+2040,(outside),China,avoided first-core feedstock purchase,1.4378,real resource saving
+2040,Russia,(outside),"downblending, handling and safeguards",0.0649,real resource cost
+2041,United States,Russia,payment for verified reductions,4.3706,transfer
+2041,China,Russia,equipment price discount (export subsidy),8.1886,transfer
+2041,China,Russia,cash credit beyond equipment premium,2.9012,transfer
+2041,China,Russia,seed fuel purchase,1.4378,transfer
+2041,(outside),China,avoided first-core feedstock purchase,1.4378,real resource saving
+2041,Russia,(outside),"downblending, handling and safeguards",0.0649,real resource cost
+2042,United States,Russia,payment for verified reductions,4.5651,transfer
+2042,China,Russia,equipment price discount (export subsidy),8.871,transfer
+2042,China,Russia,cash credit beyond equipment premium,3.1464,transfer
+2042,China,Russia,seed fuel purchase,1.4378,transfer
+2042,(outside),China,avoided first-core feedstock purchase,1.4378,real resource saving
+2042,Russia,(outside),"downblending, handling and safeguards",0.0649,real resource cost
+2043,United States,Russia,payment for verified reductions,4.7596,transfer
+2043,China,Russia,equipment price discount (export subsidy),9.5533,transfer
+2043,China,Russia,cash credit beyond equipment premium,3.3917,transfer
+2043,China,Russia,seed fuel purchase,1.4378,transfer
+2043,(outside),China,avoided first-core feedstock purchase,1.4378,real resource saving
+2043,Russia,(outside),"downblending, handling and safeguards",0.0649,real resource cost
+2044,United States,Russia,payment for verified reductions,4.9542,transfer
+2044,China,Russia,equipment price discount (export subsidy),10.2357,transfer
+2044,China,Russia,cash credit beyond equipment premium,3.6369,transfer
+2044,China,Russia,seed fuel purchase,1.4378,transfer
+2044,(outside),China,avoided first-core feedstock purchase,1.4378,real resource saving
+2044,Russia,(outside),"downblending, handling and safeguards",0.0649,real resource cost
+2045,United States,Russia,payment for verified reductions,5.1487,transfer
+2045,China,Russia,equipment price discount (export subsidy),10.9181,transfer
+2045,China,Russia,cash credit beyond equipment premium,3.8821,transfer
+2045,China,Russia,seed fuel purchase,1.4378,transfer
+2045,(outside),China,avoided first-core feedstock purchase,1.4378,real resource saving
+2045,Russia,(outside),"downblending, handling and safeguards",0.0649,real resource cost
+2046,United States,Russia,payment for verified reductions,5.2701,transfer
+2046,China,Russia,equipment price discount (export subsidy),11.6005,transfer
+2046,China,Russia,cash credit beyond equipment premium,4.1274,transfer
+2046,China,Russia,seed fuel purchase,1.4378,transfer
+2046,(outside),China,avoided first-core feedstock purchase,1.4378,real resource saving
+2046,Russia,(outside),"downblending, handling and safeguards",0.0649,real resource cost
+2047,United States,Russia,payment for verified reductions,5.379,transfer
+2047,China,Russia,equipment price discount (export subsidy),12.2829,transfer
+2047,China,Russia,cash credit beyond equipment premium,4.3726,transfer
+2048,United States,Russia,payment for verified reductions,5.488,transfer
+2048,China,Russia,equipment price discount (export subsidy),12.9652,transfer
+2048,China,Russia,cash credit beyond equipment premium,4.6179,transfer
+2049,United States,Russia,payment for verified reductions,5.5969,transfer
+2049,China,Russia,equipment price discount (export subsidy),13.6476,transfer
+2049,China,Russia,cash credit beyond equipment premium,4.8631,transfer
+2050,United States,Russia,payment for verified reductions,5.7058,transfer
+2050,China,Russia,equipment price discount (export subsidy),14.33,transfer
+2050,China,Russia,cash credit beyond equipment premium,5.1083,transfer

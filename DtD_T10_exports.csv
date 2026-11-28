@@ -1,0 +1,28 @@
+country,scenario,exported_share,avoided_domestic_mt,export_combustion_bound_mt,global_net_avoided_mt
+United States,full displacement,0.25,3022.3,2307.2,3022.3
+United States,full displacement,0.5,3022.3,2307.2,3022.3
+United States,full displacement,1.0,3022.3,2307.2,3022.3
+United States,partial (50%),0.25,3022.3,2307.2,2733.9
+United States,partial (50%),0.5,3022.3,2307.2,2445.5
+United States,partial (50%),1.0,3022.3,2307.2,1868.7
+United States,additional consumption,0.25,3022.3,2307.2,2445.5
+United States,additional consumption,0.5,3022.3,2307.2,1868.7
+United States,additional consumption,1.0,3022.3,2307.2,715.1
+Russia,full displacement,0.25,243.1,269.0,243.1
+Russia,full displacement,0.5,243.1,269.0,243.1
+Russia,full displacement,1.0,243.1,269.0,243.1
+Russia,partial (50%),0.25,243.1,269.0,209.5
+Russia,partial (50%),0.5,243.1,269.0,175.9
+Russia,partial (50%),1.0,243.1,269.0,108.6
+Russia,additional consumption,0.25,243.1,269.0,175.9
+Russia,additional consumption,0.5,243.1,269.0,108.6
+Russia,additional consumption,1.0,243.1,269.0,-25.9
+China,full displacement,0.25,1943.2,1521.7,1943.2
+China,full displacement,0.5,1943.2,1521.7,1943.2
+China,full displacement,1.0,1943.2,1521.7,1943.2
+China,partial (50%),0.25,1943.2,1521.7,1753.0
+China,partial (50%),0.5,1943.2,1521.7,1562.7
+China,partial (50%),1.0,1943.2,1521.7,1182.3
+China,additional consumption,0.25,1943.2,1521.7,1562.7
+China,additional consumption,0.5,1943.2,1521.7,1182.3
+China,additional consumption,1.0,1943.2,1521.7,421.4

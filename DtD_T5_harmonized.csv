@@ -1,0 +1,4 @@
+country,central_bn,low_bn,high_bn,ref_mt,alt_mt,avoided_mt,basis
+United States,9.15,-192.08,230.82,3292.2,269.94,3022.26,reference-cost pathway at late-2025 prices incl. US$3.31bn net agricultural methane program; cost target as upper case
+Russia,-20.18,-37.62,6.6,324.16,81.05,243.11,V17 owner-inclusive selected mix; first-of-a-kind HTGR as lower case
+China,77.92,10.89,77.92,2074.35,131.17,1943.18,evidence-constrained transport solution incl. vehicle ownership; separate agricultural program excluded; conservative case as lower case

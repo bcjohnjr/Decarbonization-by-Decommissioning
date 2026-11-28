@@ -1,4 +1,4 @@
-country,design,gwt,cf,gwd_th_per_yr,u235_t_per_yr,first_core_u235_t,years_on_national_share
-United States,"Xe-100 (15.5%, ~168 GWd/t)",111.41,0.93,37817,34.79,133.0,
-Russia,V17 selected HTGR build (200 MWth class; availability assumed 0.90),166.2,0.9,54597,51.51,166.2,
-China,"HTR-PM (8.5%, 90 GWd/t)",331.5,0.93,112528,106.28,331.4,
+country,design,gwt,cf,gwd_yr,u235_t_yr,first_core_t
+United States,Xe-100 (15.5%),111.41,0.93,37817,34.79,133.0
+Russia,"HTGR, 200 MWt class (assumed yield)",166.2,0.9,54597,51.51,166.2
+China,HTR-PM (8.5%),331.5,0.93,112528,106.28,331.4
