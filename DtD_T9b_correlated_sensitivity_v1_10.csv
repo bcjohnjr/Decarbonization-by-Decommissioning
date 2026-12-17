@@ -1,0 +1,4 @@
+case,russia_gains_25,all_three_gain_25,us_negative_before,breakeven_p50,breakeven_p95
+independent (script),85.47,65.82,29.44,8.17,38.96
+correlated rho=0.5,77.0,65.2,29.81,8.4,56.7
+correlated rho=1.0,68.58,67.49,29.81,8.6,67.79

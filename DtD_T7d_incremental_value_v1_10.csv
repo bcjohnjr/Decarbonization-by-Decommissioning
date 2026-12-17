@@ -1,0 +1,5 @@
+case,breakeven,before_Un,before_Ru,before_Ch,after25_Un,after25_Ru,after25_Ch
+central,0.1364,163.56,-73.87,377.49,122.67,61.51,283.0
+no seed-fuel trade,0.1573,163.56,-85.16,377.49,122.67,50.21,283.0
+no weapons-budget saving,0.2167,40.85,-90.96,377.49,30.41,13.96,283.0
+"transport only (no disarmament, verification or seed trade)",0.2318,44.6,-98.36,379.78,33.45,7.74,284.84
